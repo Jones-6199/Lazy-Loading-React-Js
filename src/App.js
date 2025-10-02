@@ -12,6 +12,7 @@ import OrdersNotConfirmed from "./Components/OrdersNotConfirmed";
 import Users from "./Components/Users";
 import UsersDetails from "./Components/UsersDetails";
 import AdminDetails from "./Components/AdminDetails";
+import Profile from "./Components/Profile";
 
 const LazyLoading = React.lazy(() => import("./Components/About"));
 
@@ -19,8 +20,13 @@ function App() {
   return (
     <div className="App">
       <Router>
+        <contextProvider>
+
+      
         <NavBar />
         <Routes>
+
+
           <Route
             path="/"
             element={
@@ -57,7 +63,9 @@ function App() {
           </Route>
 
           <Route path="*" element={<h1>404 PAGE NOT FOUND</h1>} />
+          <Route path="/profile" element={<Profile/>}  />
         </Routes>
+          </contextProvider>
       </Router>
     </div>
   );

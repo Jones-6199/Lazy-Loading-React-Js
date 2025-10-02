@@ -35,6 +35,7 @@ const navBarStyles = ({isActive}) => {
         <NavLink style={navBarStyles}   to="/about">About</NavLink>
         <NavLink  style={navBarStyles} to="/contact">Contact</NavLink>
         <NavLink style={navBarStyles} to='/products'  >Products</NavLink>
+        <NavLink style={navBarStyles} to="/Profile" >Profile</NavLink>
       </nav>
     </div>
   );
